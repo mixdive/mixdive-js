@@ -172,7 +172,8 @@ More SDKs are on the way. Missing one for your platform? Tell us at
 
 ## License
 
-This SDK is Apache-2.0. The Mixdive server itself is commercial software you run
-on your own machines, and [that
-distinction](https://docs.mixdive.com/start/open-source/?utm_source=npm&utm_medium=referral&utm_campaign=browser_readme&utm_content=license)
-is worth two minutes if it matters to you.
+This SDK is Apache-2.0. The Mixdive server is open source under the AGPL-3.0
+([github.com/mixdive/mixdive](https://github.com/mixdive/mixdive)), and [what
+the two licences mean for
+you](https://docs.mixdive.com/start/open-source/?utm_source=npm&utm_medium=referral&utm_campaign=browser_readme&utm_content=license)
+takes two minutes to read.
